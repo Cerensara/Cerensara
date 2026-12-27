@@ -4,10 +4,10 @@ Bursa Uludağ Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Yazılım 
 
 ---
 
-### 🛡️ Siber Güvenlik & Eğitim Yolculuğum
+### 🛡️ **Siber Güvenlik & Eğitim Yolculuğum**
 * 🎓 Cisco Networking Academy: Ağ temelleri ve siber güvenlik prensipleri üzerine eğitim programına katılarak teorik altyapımı güçlendiriyorum.
-* 🚩 TryHackMe & HackTheBox: Öğrendiğim teorik bilgileri pratiğe dökmek için düzenli olarak CTF ve zafiyetli makine çözümleri üzerinde çalışıyorum.
-* 💻 Sürekli Öğrenme: Her gün yeni bir kavram öğrenmeyi, aldığım notları ve geliştirdiğim küçük projeleri burada belgelemeyi hedefliyorum.
+* 🚩 **TryHackMe & HackTheBox**: Öğrendiğim teorik bilgileri pratiğe dökmek için düzenli olarak CTF ve zafiyetli makine çözümleri üzerinde çalışıyorum.
+* 💻 **Sürekli Öğrenme**: Her gün yeni bir kavram öğrenmeyi, aldığım notları ve geliştirdiğim küçük projeleri burada belgelemeyi hedefliyorum.
 - 🎓 **Udemy**: Sistem yönetimi, IT altyapısı ve sızma testleri (etik hackerlık) üzerine kapsamlı eğitimler alarak teknik yetkinliklerimi artırıyorum. IT mühendisliği ve etik hackerlık üzerine sertifika aldım.
 
 
